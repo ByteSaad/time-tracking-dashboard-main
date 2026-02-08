@@ -38,7 +38,7 @@ Users should be able to:
 
 ### 🔗 Links
 
-- **Live Site URL:** Add your live site link here
+- **Live Site URL:** https://time-tracking-dashboard-js-one.vercel.app/
 
 ---
 
