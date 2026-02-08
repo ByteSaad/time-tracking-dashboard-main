@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <!-- displays site properly based on user's device -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- CSS Style Sheet Link -->
+  <link rel="stylesheet" href="style.css">
+
+  <!-- google font link -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,300..900;1,300..900&display=swap"
+    rel="stylesheet">
+
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+
+  <title>Frontend Mentor | Time tracking dashboard</title>
+
+</head>
+
+<body>
+
+  <main class="dashboard-layout">
+    <header class="profile-card">
+      <div class="profile-user">
+        <div class="profile-avatar">
+          <img src="images/image-saad.jpg" alt="Profile picture of Saad Ali">
+        </div>
+        <div class="profile-details">
+          <span class="profile-label">Report for</span>
+          <h1 class="profile-name">
+            Saad Iqbal
+          </h1>
+        </div>
+      </div>
+      <nav class="timeframe-nav">
+        <button class="timeframe-btn timeframe-btn--daily" aria-pressed="false">Daily</button>
+        <button class="timeframe-btn timeframe-btn--weekly  is-active"  aria-pressed="false" >Weekly</button>
+        <button class="timeframe-btn timeframe-btn--monthly" aria-pressed="false">Monthly</button>
+      </nav>
+    </header>
+
+    <div class="dashboard-grid">
+      <section class="activity-card activity-card--work">
+        <div class="activity-content">
+          <div class="activity-header">
+            <h2 class="activity-title">Work</h2>
+            <button class="activity-menu" aria-label="Activity options"></button>
+          </div>
+          <div class="activity-stats">
+            <p class="current-hours"><span class="current-hours-value">32</span>hrs</p>
+            <p class="previous-hours">Last Week - <span class="previous-hours-value">36</span>hrs</p>
+          </div>
+
+        </div>
+
+      </section>
+
+      <section class="activity-card activity-card--play">
+        <div class="activity-content">
+          <div class="activity-header">
+            <h2 class="activity-title">Play</h2>
+            <button class="activity-menu" aria-label="Activity options"></button>
+          </div>
+          <div class="activity-stats">
+            <p class="current-hours"><span class="current-hours-value">10</span>hrs</p>
+            <p class="previous-hours">Last Week - <span class="previous-hours-value">8</span>hrs</p>
+          </div>
+
+        </div>
+
+      </section>
+
+      <section class="activity-card activity-card--study">
+        <div class="activity-content">
+          <div class="activity-header">
+            <h2 class="activity-title">Study</h2>
+            <button class="activity-menu" aria-label="Activity options"></button>
+          </div>
+          <div class="activity-stats">
+            <p class="current-hours"><span class="current-hours-value">4</span>hrs</p>
+            <p class="previous-hours">Last Week - <span class="previous-hours-value">7</span>hrs</p>
+          </div>
+
+        </div>
+
+      </section>
+
+      <section class="activity-card activity-card--exercise">
+        <div class="activity-content">
+          <div class="activity-header">
+            <h2 class="activity-title">Exercise</h2>
+            <button class="activity-menu" aria-label="Activity options"></button>
+          </div>
+          <div class="activity-stats">
+            <p class="current-hours"><span class="current-hours-value">4</span>hrs</p>
+            <p class="previous-hours">Last Week - <span class="previous-hours-value">5</span>hrs</p>
+          </div>
+
+        </div>
+
+      </section>
+
+      <section class="activity-card activity-card--social">
+        <div class="activity-content">
+          <div class="activity-header">
+            <h2 class="activity-title">Social</h2>
+            <button class="activity-menu" aria-label="Activity options"></button>
+          </div>
+          <div class="activity-stats">
+            <p class="current-hours"><span class="current-hours-value">5</span>hrs</p>
+            <p class="previous-hours">Last Week - <span class="previous-hours-value">10</span>hrs</p>
+          </div>
+
+        </div>
+
+      </section>
+
+      <section class="activity-card activity-card--selfcare">
+        <div class="activity-content">
+          <div class="activity-header">
+            <h2 class="activity-title">Self Care</h2>
+            <button class="activity-menu" aria-label="Activity options"></button>
+          </div>
+          <div class="activity-stats">
+            <p class="current-hours"><span class="current-hours-value">2</span>hrs</p>
+            <p class="previous-hours">Last Week - <span class="previous-hours-value">2</span>hrs</p>
+          </div>
+
+        </div>
+
+      </section>
+
+
+
+    </div>
+  </main>
+
+ 
+  <!-- JS -->
+  <script src="script.js">
+  </script>
+
+</body>
+
+</html>
+

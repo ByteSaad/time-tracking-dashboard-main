@@ -1,0 +1,350 @@
+/* css reset */
+/* 1. Use a more-intuitive box-sizing model */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+/* 2. Remove default margin */
+*:not(dialog) {
+  margin: 0;
+}
+
+body {
+  /* 3. Add accessible line-height */
+  line-height: 1.5;
+  /* 4. Improve text rendering */
+  -webkit-font-smoothing: antialiased;
+}
+
+/* 5. Improve media defaults */
+img,
+picture,
+video,
+canvas,
+svg {
+  display: block;
+  max-width: 100%;
+}
+
+/* css variable */
+
+:root {
+  /* ====================
+     Colors
+  ==================== */
+
+  /* Activity Colors */
+  --clr-profile: hsl(246, 80%, 60%);
+  --clr-work: hsl(15, 100%, 70%);
+  --clr-play: hsl(195, 74%, 62%);
+  --clr-study: hsl(348, 100%, 68%);
+  --clr-exercise: hsl(145, 58%, 55%);
+  --clr-social: hsl(264, 64%, 52%);
+  --clr-self-care: hsl(43, 84%, 65%);
+
+  /* ### Neutral */
+  --clr-neutral-100: hsl(0, 0%, 100%);
+  --clr-neutral-200: hsl(236, 100%, 87%);
+  --clr-neutral-500: hsl(234, 7%, 29%);
+  --clr-neutral-900: hsl(235, 46%, 20%);
+  --clr-neutral-950: hsl(226, 43%, 10%);
+  --clr-card-hover: hsl(236, 41%, 34%);
+
+  /* ====================
+     Typography
+  ==================== */
+
+  --fw-light: 300;
+  --fw-regular: 400;
+  --fw-medium: 500;
+}
+
+/* base styling */
+
+body {
+  font-family: "Rubik", sans-serif;
+  background-color: var(--clr-neutral-950);
+  padding: 50px 32px;
+  font-size: 1.125rem;
+  min-height: 100vh;
+  display: grid;
+  place-content: center;
+  grid-template-columns: 1fr;
+}
+
+/* dashboard styling */
+
+.dashboard-layout {
+  display: grid;
+  gap: 1.2rem;
+}
+
+.dashboard-grid {
+  display: grid;
+  gap: 1.2rem;
+}
+
+/* profile-card styling */
+
+.profile-card {
+  background-color: var(--clr-neutral-900);
+  border-radius: 1rem;
+  overflow: hidden;
+}
+
+.profile-user {
+  background-color: var(--clr-profile);
+  padding: 2rem;
+  border-radius: 1rem;
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+}
+
+.profile-avatar {
+  width: 65px;
+  height: 65px;
+  border-radius: 100%;
+  overflow: hidden;
+  border: 3px solid var(--clr-neutral-100);
+}
+
+.profile-avatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.profile-label {
+  color: var(--clr-neutral-200);
+  font-size: 0.9rem;
+}
+
+.profile-name {
+  color: var(--clr-neutral-100);
+  font-size: clamp(1.4rem, 0.329rem + 4.571vw, 3.2rem);
+  font-weight: var(--fw-light);
+  line-height: 1.3;
+}
+
+/* timeframe-nav styling */
+
+.timeframe-nav {
+  padding: 2rem 1rem 1.2rem 1rem;
+  background-color: var(--clr-neutral-900);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.timeframe-btn {
+  color: hsla(0, 0%, 100%, 0.538);
+  border: none;
+  background-color: var(--clr-neutral-900);
+  font-weight: var(--fw-medium);
+  font-family: inherit;
+  font-size: clamp(0.83rem, 0.402rem + 1.523vw, 1.125rem);
+  transition: color 0.3s ease;
+}
+
+/* hover  , foucusVisible */
+.timeframe-btn:hover {
+  color: var(--clr-neutral-100);
+  cursor: pointer;
+}
+
+.timeframe-btn:focus-visible{
+  outline: 2px solid var(--clr-neutral-200);
+  outline-offset: 4px;
+}
+
+/* Active state for selected timeframe button */
+.is-active {
+  color: var(--clr-neutral-100);
+}
+
+
+/* activity card styling */
+
+.activity-card {
+  color: var(--clr-neutral-100);
+  border-radius: 1.5rem;
+  padding-top: 2.5rem;
+  overflow: hidden;
+  background-repeat: no-repeat;
+  background-position: 97% 0%;
+}
+
+.activity-card--work {
+  background-color: var(--clr-work);
+  background-image: url(images/icon-work.svg);
+}
+
+.activity-card--play {
+  background-color: var(--clr-play);
+  background-image: url(images/icon-play.svg);
+}
+
+.activity-card--study {
+  background-color: var(--clr-study);
+  background-image: url(images/icon-study.svg);
+}
+
+.activity-card--exercise {
+  background-color: var(--clr-exercise);
+  background-image: url(images/icon-exercise.svg);
+}
+
+.activity-card--social {
+  background-color: var(--clr-social);
+  background-image: url(images/icon-social.svg);
+}
+
+.activity-card--selfcare {
+  background-color: var(--clr-self-care);
+  background-image: url(images/icon-self-care.svg);
+}
+
+/* activity-content styling */
+
+.activity-content {
+  background-color: var(--clr-neutral-900);
+  border-radius: 1rem;
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  cursor: pointer;
+}
+
+/* hover */
+.activity-content:hover {
+  background-color: var(--clr-card-hover);
+}
+
+.activity-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.activity-stats {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.activity-menu {
+  background-color: transparent;
+  border: none;
+  background-image: url(images/icon-ellipsis.svg);
+  background-repeat: no-repeat;
+  width: 30px;
+  height: 10px;
+}
+
+.activity-title {
+  font-weight: var(--fw-regular);
+  font-size: clamp(1rem, 0.6rem + 1.28vw, 1.2rem);
+}
+
+.current-hours {
+  font-size: clamp(2rem, 1.286rem + 2.286vw, 3rem);
+  font-weight: var(--fw-light);
+}
+
+.previous-hours {
+  color: hsla(0, 0%, 100%, 0.538);
+  font-size: clamp(0.9rem, 0.45rem + 1.44vw, 1.125rem);
+}
+
+
+
+
+/* media queries */
+
+@media (width >= 575px) {
+  .timeframe-nav {
+    justify-content: center;
+    gap: 1rem;
+  }
+}
+
+@media (width >= 770px) {
+  .dashboard-layout {
+    grid-template-columns: 0.5fr 1fr;
+  }
+
+  .dashboard-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .profile-card {
+    height: 100%;
+  }
+
+  .profile-user {
+    height: 50%;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+    gap: 1.5rem;
+  }
+
+  .profile-avatar {
+    width: 80px;
+    height: 80px;
+  }
+
+  .profile-name {
+    line-height: 1.1;
+    margin-top: 0.3rem;
+  }
+
+  .timeframe-nav {
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+    gap: 1.3rem;
+    height: 50%;
+  }
+
+  .activity-stats {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+
+@media (width >= 900px) {
+  .dashboard-layout {
+    grid-template-columns: 0.3fr 1fr;
+  }
+
+  .dashboard-grid {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+  }
+
+  .profile-user {
+    height: 70%;
+  }
+
+  .profile-avatar {
+    width: 90px;
+    height: 90px;
+  }
+  .timeframe-nav {
+    height: 30%;
+    padding: 1rem;
+    gap: 1rem;
+  }
+
+  .activity-card {
+    padding-top: 3rem;
+  }
+  .activity-content {
+    padding: 2rem 1rem;
+  }
+}
